@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Tina - AI insurance consultant API (Express + Google Gemini)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.3.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
