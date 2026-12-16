@@ -67,7 +67,6 @@ Answer Tina's opt-in question, then tell her about your vehicle and what you're 
 | 15-year-old car, low value, tight budget | Third Party |
 | Work truck, 5 years old | Comprehensive (no MBI for trucks) |
 
-![Screenshot of the chat with Tina](docs/screenshot.png)
 <!-- TODO: add a screenshot at docs/screenshot.png -->
 
 ## My role
